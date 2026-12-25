@@ -1,0 +1,10 @@
+{
+  "email": {
+    "reference": "SKT/417",
+    "lines": [
+      { "source": "4 pcs of 10mm clear toughened, 900 x 2100 mm each", "glass": "clear toughened", "thickness_mm": 10, "width_mm": 900, "height_mm": 2100, "quantity": 4 },
+      { "source": "2 pcs 8mm frosted 600 x 1200 mm", "glass": "frosted", "thickness_mm": 8, "width_mm": 600, "height_mm": 1200, "quantity": 2 },
+      { "source": "The table top is 12mm extra clear, 5 feet by 3 feet I think", "glass": "extra clear", "thickness_mm": 12, "width_mm": null, "height_mm": null, "quantity": null }
+    ]
+  }
+}
