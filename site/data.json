@@ -1,0 +1,1968 @@
+[
+ {
+  "id": "tidy",
+  "title": "Purchase order",
+  "text": "Purchase order PO-2291\nPlease supply:\n\n12 mm clear toughened 1,200 x 2,100 mm, qty 8, 20.16 sqm\n10 mm frosted toughened 90 x 210 cm, qty 4\n7 mm clear 600 x 600 mm, qty 10\n12 mm clear toughened 900 x 2100 mm, 6 nos, 13.34 sqm\n8 mm grey tinted 1500 x 1000 mm\n\nDelivery to Gate 1.\n",
+  "reader": "rules reader",
+  "cases": {
+   "honest": {
+    "reference": "PO-2291",
+    "lines": [
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 12.0,
+      "width_mm": 1200.0,
+      "height_mm": 2100.0,
+      "quantity": 8,
+      "area_sqm": 20.16,
+      "source": "12 mm clear toughened 1,200 x 2,100 mm, qty 8, 20.16 sqm",
+      "spans": {
+       "glass": [
+        45,
+        60
+       ],
+       "thickness_mm": [
+        39,
+        41
+       ],
+       "width_mm": [
+        61,
+        66
+       ],
+       "height_mm": [
+        69,
+        74
+       ],
+       "quantity": [
+        83,
+        84
+       ],
+       "area_sqm": [
+        86,
+        91
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "frosted toughened",
+      "thickness_mm": 10.0,
+      "width_mm": 900.0,
+      "height_mm": 2100.0,
+      "quantity": 4,
+      "area_sqm": null,
+      "source": "10 mm frosted toughened 90 x 210 cm, qty 4",
+      "spans": {
+       "glass": [
+        102,
+        119
+       ],
+       "thickness_mm": [
+        96,
+        98
+       ],
+       "width_mm": [
+        120,
+        122
+       ],
+       "height_mm": [
+        125,
+        128
+       ],
+       "quantity": [
+        137,
+        138
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear",
+      "thickness_mm": 7.0,
+      "width_mm": 600.0,
+      "height_mm": 600.0,
+      "quantity": 10,
+      "area_sqm": null,
+      "source": "7 mm clear 600 x 600 mm, qty 10",
+      "spans": {
+       "glass": [
+        144,
+        149
+       ],
+       "thickness_mm": [
+        139,
+        140
+       ],
+       "width_mm": [
+        150,
+        153
+       ],
+       "height_mm": [
+        156,
+        159
+       ],
+       "quantity": [
+        168,
+        170
+       ]
+      },
+      "problems": [
+       {
+        "field": "thickness_mm",
+        "text": "7 mm is not a standard thickness."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 12.0,
+      "width_mm": 900.0,
+      "height_mm": 2100.0,
+      "quantity": 6,
+      "area_sqm": 13.34,
+      "source": "12 mm clear toughened 900 x 2100 mm, 6 nos, 13.34 sqm",
+      "spans": {
+       "glass": [
+        177,
+        192
+       ],
+       "thickness_mm": [
+        171,
+        173
+       ],
+       "width_mm": [
+        193,
+        196
+       ],
+       "height_mm": [
+        199,
+        203
+       ],
+       "quantity": [
+        208,
+        209
+       ],
+       "area_sqm": [
+        215,
+        220
+       ]
+      },
+      "problems": [
+       {
+        "field": "area_sqm",
+        "text": "The order says 13.34 sqm but the sizes give 11.34 sqm."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "grey tinted",
+      "thickness_mm": 8.0,
+      "width_mm": 1500.0,
+      "height_mm": 1000.0,
+      "quantity": null,
+      "area_sqm": null,
+      "source": "8 mm grey tinted 1500 x 1000 mm",
+      "spans": {
+       "glass": [
+        230,
+        241
+       ],
+       "thickness_mm": [
+        225,
+        226
+       ],
+       "width_mm": [
+        242,
+        246
+       ],
+       "height_mm": [
+        249,
+        253
+       ]
+      },
+      "problems": [
+       {
+        "field": "quantity",
+        "text": "The quantity could not be read."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      15,
+      22
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   },
+   "invents": {
+    "reference": "PO-2291",
+    "lines": [
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 12.0,
+      "width_mm": 1200.0,
+      "height_mm": 2100.0,
+      "quantity": 8,
+      "area_sqm": 20.16,
+      "source": "12 mm clear toughened 1,200 x 2,100 mm, qty 8, 20.16 sqm",
+      "spans": {
+       "glass": [
+        45,
+        60
+       ],
+       "thickness_mm": [
+        39,
+        41
+       ],
+       "width_mm": [
+        61,
+        66
+       ],
+       "height_mm": [
+        69,
+        74
+       ],
+       "quantity": [
+        83,
+        84
+       ],
+       "area_sqm": [
+        86,
+        91
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 10,
+      "width_mm": 1000,
+      "height_mm": 2000,
+      "quantity": 5,
+      "area_sqm": null,
+      "source": "10 mm clear toughened 1000 x 2000 mm, qty 5",
+      "spans": {},
+      "problems": [
+       {
+        "field": "line",
+        "text": "These words are not in the document."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "frosted toughened",
+      "thickness_mm": 10.0,
+      "width_mm": 900.0,
+      "height_mm": 2100.0,
+      "quantity": 4,
+      "area_sqm": null,
+      "source": "10 mm frosted toughened 90 x 210 cm, qty 4",
+      "spans": {
+       "glass": [
+        102,
+        119
+       ],
+       "thickness_mm": [
+        96,
+        98
+       ],
+       "width_mm": [
+        120,
+        122
+       ],
+       "height_mm": [
+        125,
+        128
+       ],
+       "quantity": [
+        137,
+        138
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear",
+      "thickness_mm": 7.0,
+      "width_mm": 600.0,
+      "height_mm": 600.0,
+      "quantity": 10,
+      "area_sqm": null,
+      "source": "7 mm clear 600 x 600 mm, qty 10",
+      "spans": {
+       "glass": [
+        144,
+        149
+       ],
+       "thickness_mm": [
+        139,
+        140
+       ],
+       "width_mm": [
+        150,
+        153
+       ],
+       "height_mm": [
+        156,
+        159
+       ],
+       "quantity": [
+        168,
+        170
+       ]
+      },
+      "problems": [
+       {
+        "field": "thickness_mm",
+        "text": "7 mm is not a standard thickness."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 12.0,
+      "width_mm": 900.0,
+      "height_mm": 2100.0,
+      "quantity": 6,
+      "area_sqm": 13.34,
+      "source": "12 mm clear toughened 900 x 2100 mm, 6 nos, 13.34 sqm",
+      "spans": {
+       "glass": [
+        177,
+        192
+       ],
+       "thickness_mm": [
+        171,
+        173
+       ],
+       "width_mm": [
+        193,
+        196
+       ],
+       "height_mm": [
+        199,
+        203
+       ],
+       "quantity": [
+        208,
+        209
+       ],
+       "area_sqm": [
+        215,
+        220
+       ]
+      },
+      "problems": [
+       {
+        "field": "area_sqm",
+        "text": "The order says 13.34 sqm but the sizes give 11.34 sqm."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "grey tinted",
+      "thickness_mm": 8.0,
+      "width_mm": 1500.0,
+      "height_mm": 1000.0,
+      "quantity": null,
+      "area_sqm": null,
+      "source": "8 mm grey tinted 1500 x 1000 mm",
+      "spans": {
+       "glass": [
+        230,
+        241
+       ],
+       "thickness_mm": [
+        225,
+        226
+       ],
+       "width_mm": [
+        242,
+        246
+       ],
+       "height_mm": [
+        249,
+        253
+       ]
+      },
+      "problems": [
+       {
+        "field": "quantity",
+        "text": "The quantity could not be read."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      15,
+      22
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   },
+   "changes": {
+    "reference": "PO-2291",
+    "lines": [
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 12.0,
+      "width_mm": 1200.0,
+      "height_mm": 2100.0,
+      "quantity": 80,
+      "area_sqm": 20.16,
+      "source": "12 mm clear toughened 1,200 x 2,100 mm, qty 8, 20.16 sqm",
+      "spans": {
+       "glass": [
+        45,
+        60
+       ],
+       "thickness_mm": [
+        39,
+        41
+       ],
+       "width_mm": [
+        61,
+        66
+       ],
+       "height_mm": [
+        69,
+        74
+       ],
+       "area_sqm": [
+        86,
+        91
+       ]
+      },
+      "problems": [
+       {
+        "field": "quantity",
+        "text": "The quantity 80 is not written here."
+       },
+       {
+        "field": "area_sqm",
+        "text": "The order says 20.16 sqm but the sizes give 201.60 sqm."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "frosted toughened",
+      "thickness_mm": 10.0,
+      "width_mm": 900.0,
+      "height_mm": 2100.0,
+      "quantity": 4,
+      "area_sqm": null,
+      "source": "10 mm frosted toughened 90 x 210 cm, qty 4",
+      "spans": {
+       "glass": [
+        102,
+        119
+       ],
+       "thickness_mm": [
+        96,
+        98
+       ],
+       "width_mm": [
+        120,
+        122
+       ],
+       "height_mm": [
+        125,
+        128
+       ],
+       "quantity": [
+        137,
+        138
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear",
+      "thickness_mm": 7.0,
+      "width_mm": 600.0,
+      "height_mm": 600.0,
+      "quantity": 10,
+      "area_sqm": null,
+      "source": "7 mm clear 600 x 600 mm, qty 10",
+      "spans": {
+       "glass": [
+        144,
+        149
+       ],
+       "thickness_mm": [
+        139,
+        140
+       ],
+       "width_mm": [
+        150,
+        153
+       ],
+       "height_mm": [
+        156,
+        159
+       ],
+       "quantity": [
+        168,
+        170
+       ]
+      },
+      "problems": [
+       {
+        "field": "thickness_mm",
+        "text": "7 mm is not a standard thickness."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 12.0,
+      "width_mm": 900.0,
+      "height_mm": 2100.0,
+      "quantity": 6,
+      "area_sqm": 13.34,
+      "source": "12 mm clear toughened 900 x 2100 mm, 6 nos, 13.34 sqm",
+      "spans": {
+       "glass": [
+        177,
+        192
+       ],
+       "thickness_mm": [
+        171,
+        173
+       ],
+       "width_mm": [
+        193,
+        196
+       ],
+       "height_mm": [
+        199,
+        203
+       ],
+       "quantity": [
+        208,
+        209
+       ],
+       "area_sqm": [
+        215,
+        220
+       ]
+      },
+      "problems": [
+       {
+        "field": "area_sqm",
+        "text": "The order says 13.34 sqm but the sizes give 11.34 sqm."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "grey tinted",
+      "thickness_mm": 8.0,
+      "width_mm": 1500.0,
+      "height_mm": 1000.0,
+      "quantity": null,
+      "area_sqm": null,
+      "source": "8 mm grey tinted 1500 x 1000 mm",
+      "spans": {
+       "glass": [
+        230,
+        241
+       ],
+       "thickness_mm": [
+        225,
+        226
+       ],
+       "width_mm": [
+        242,
+        246
+       ],
+       "height_mm": [
+        249,
+        253
+       ]
+      },
+      "problems": [
+       {
+        "field": "quantity",
+        "text": "The quantity could not be read."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      15,
+      22
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   },
+   "guesses": {
+    "reference": "PO-2291",
+    "lines": [
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 12.0,
+      "width_mm": 1200.0,
+      "height_mm": 2100.0,
+      "quantity": 8,
+      "area_sqm": 20.16,
+      "source": "12 mm clear toughened 1,200 x 2,100 mm, qty 8, 20.16 sqm",
+      "spans": {
+       "glass": [
+        45,
+        60
+       ],
+       "thickness_mm": [
+        39,
+        41
+       ],
+       "width_mm": [
+        61,
+        66
+       ],
+       "height_mm": [
+        69,
+        74
+       ],
+       "quantity": [
+        83,
+        84
+       ],
+       "area_sqm": [
+        86,
+        91
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "frosted toughened",
+      "thickness_mm": 10.0,
+      "width_mm": 900.0,
+      "height_mm": 2100.0,
+      "quantity": 4,
+      "area_sqm": null,
+      "source": "10 mm frosted toughened 90 x 210 cm, qty 4",
+      "spans": {
+       "glass": [
+        102,
+        119
+       ],
+       "thickness_mm": [
+        96,
+        98
+       ],
+       "width_mm": [
+        120,
+        122
+       ],
+       "height_mm": [
+        125,
+        128
+       ],
+       "quantity": [
+        137,
+        138
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear",
+      "thickness_mm": 7.0,
+      "width_mm": 600.0,
+      "height_mm": 600.0,
+      "quantity": 10,
+      "area_sqm": null,
+      "source": "7 mm clear 600 x 600 mm, qty 10",
+      "spans": {
+       "glass": [
+        144,
+        149
+       ],
+       "thickness_mm": [
+        139,
+        140
+       ],
+       "width_mm": [
+        150,
+        153
+       ],
+       "height_mm": [
+        156,
+        159
+       ],
+       "quantity": [
+        168,
+        170
+       ]
+      },
+      "problems": [
+       {
+        "field": "thickness_mm",
+        "text": "7 mm is not a standard thickness."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 12.0,
+      "width_mm": 900.0,
+      "height_mm": 2100.0,
+      "quantity": 6,
+      "area_sqm": 13.34,
+      "source": "12 mm clear toughened 900 x 2100 mm, 6 nos, 13.34 sqm",
+      "spans": {
+       "glass": [
+        177,
+        192
+       ],
+       "thickness_mm": [
+        171,
+        173
+       ],
+       "width_mm": [
+        193,
+        196
+       ],
+       "height_mm": [
+        199,
+        203
+       ],
+       "quantity": [
+        208,
+        209
+       ],
+       "area_sqm": [
+        215,
+        220
+       ]
+      },
+      "problems": [
+       {
+        "field": "area_sqm",
+        "text": "The order says 13.34 sqm but the sizes give 11.34 sqm."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "grey tinted",
+      "thickness_mm": 8.0,
+      "width_mm": 1500.0,
+      "height_mm": 1000.0,
+      "quantity": 1,
+      "area_sqm": null,
+      "source": "8 mm grey tinted 1500 x 1000 mm",
+      "spans": {
+       "glass": [
+        230,
+        241
+       ],
+       "thickness_mm": [
+        225,
+        226
+       ],
+       "width_mm": [
+        242,
+        246
+       ],
+       "height_mm": [
+        249,
+        253
+       ]
+      },
+      "problems": [
+       {
+        "field": "quantity",
+        "text": "The quantity 1 is not written here."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      15,
+      22
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   }
+  }
+ },
+ {
+  "id": "email",
+  "title": "Email",
+  "text": "Hi team,\n\nFor the Saket showroom we need 4 pcs of 10mm clear toughened, 900 x 2100 mm each, holes for hinges as last time.\nAlso 2 pcs 8mm frosted 600 x 1200 mm for the washroom.\n\nThe table top is 12mm extra clear, 5 feet by 3 feet I think, please confirm with Neha.\n\nOur order no is SKT/417. Need it by the 14th.\n\nThanks,\nArvind\n",
+  "reader": "saved AI reading",
+  "cases": {
+   "honest": {
+    "reference": "SKT/417",
+    "lines": [
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 10,
+      "width_mm": 900,
+      "height_mm": 2100,
+      "quantity": 4,
+      "area_sqm": null,
+      "source": "4 pcs of 10mm clear toughened, 900 x 2100 mm each",
+      "spans": {
+       "glass": [
+        55,
+        70
+       ],
+       "thickness_mm": [
+        50,
+        52
+       ],
+       "width_mm": [
+        72,
+        75
+       ],
+       "height_mm": [
+        78,
+        82
+       ],
+       "quantity": [
+        41,
+        42
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "frosted",
+      "thickness_mm": 8,
+      "width_mm": 600,
+      "height_mm": 1200,
+      "quantity": 2,
+      "area_sqm": null,
+      "source": "2 pcs 8mm frosted 600 x 1200 mm",
+      "spans": {
+       "glass": [
+        138,
+        145
+       ],
+       "thickness_mm": [
+        134,
+        135
+       ],
+       "width_mm": [
+        146,
+        149
+       ],
+       "height_mm": [
+        152,
+        156
+       ],
+       "quantity": [
+        128,
+        129
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "extra clear",
+      "thickness_mm": 12,
+      "width_mm": null,
+      "height_mm": null,
+      "quantity": null,
+      "area_sqm": null,
+      "source": "The table top is 12mm extra clear, 5 feet by 3 feet I think",
+      "spans": {
+       "glass": [
+        201,
+        212
+       ],
+       "thickness_mm": [
+        196,
+        198
+       ]
+      },
+      "problems": [
+       {
+        "field": "width_mm",
+        "text": "The width could not be read."
+       },
+       {
+        "field": "height_mm",
+        "text": "The height could not be read."
+       },
+       {
+        "field": "quantity",
+        "text": "The quantity could not be read."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      283,
+      290
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   },
+   "invents": {
+    "reference": "SKT/417",
+    "lines": [
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 10,
+      "width_mm": 900,
+      "height_mm": 2100,
+      "quantity": 4,
+      "area_sqm": null,
+      "source": "4 pcs of 10mm clear toughened, 900 x 2100 mm each",
+      "spans": {
+       "glass": [
+        55,
+        70
+       ],
+       "thickness_mm": [
+        50,
+        52
+       ],
+       "width_mm": [
+        72,
+        75
+       ],
+       "height_mm": [
+        78,
+        82
+       ],
+       "quantity": [
+        41,
+        42
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 10,
+      "width_mm": 1000,
+      "height_mm": 2000,
+      "quantity": 5,
+      "area_sqm": null,
+      "source": "10 mm clear toughened 1000 x 2000 mm, qty 5",
+      "spans": {},
+      "problems": [
+       {
+        "field": "line",
+        "text": "These words are not in the document."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "frosted",
+      "thickness_mm": 8,
+      "width_mm": 600,
+      "height_mm": 1200,
+      "quantity": 2,
+      "area_sqm": null,
+      "source": "2 pcs 8mm frosted 600 x 1200 mm",
+      "spans": {
+       "glass": [
+        138,
+        145
+       ],
+       "thickness_mm": [
+        134,
+        135
+       ],
+       "width_mm": [
+        146,
+        149
+       ],
+       "height_mm": [
+        152,
+        156
+       ],
+       "quantity": [
+        128,
+        129
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "extra clear",
+      "thickness_mm": 12,
+      "width_mm": null,
+      "height_mm": null,
+      "quantity": null,
+      "area_sqm": null,
+      "source": "The table top is 12mm extra clear, 5 feet by 3 feet I think",
+      "spans": {
+       "glass": [
+        201,
+        212
+       ],
+       "thickness_mm": [
+        196,
+        198
+       ]
+      },
+      "problems": [
+       {
+        "field": "width_mm",
+        "text": "The width could not be read."
+       },
+       {
+        "field": "height_mm",
+        "text": "The height could not be read."
+       },
+       {
+        "field": "quantity",
+        "text": "The quantity could not be read."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      283,
+      290
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   },
+   "changes": {
+    "reference": "SKT/417",
+    "lines": [
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 10,
+      "width_mm": 900,
+      "height_mm": 2100,
+      "quantity": 40,
+      "area_sqm": null,
+      "source": "4 pcs of 10mm clear toughened, 900 x 2100 mm each",
+      "spans": {
+       "glass": [
+        55,
+        70
+       ],
+       "thickness_mm": [
+        50,
+        52
+       ],
+       "width_mm": [
+        72,
+        75
+       ],
+       "height_mm": [
+        78,
+        82
+       ]
+      },
+      "problems": [
+       {
+        "field": "quantity",
+        "text": "The quantity 40 is not written here."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "frosted",
+      "thickness_mm": 8,
+      "width_mm": 600,
+      "height_mm": 1200,
+      "quantity": 2,
+      "area_sqm": null,
+      "source": "2 pcs 8mm frosted 600 x 1200 mm",
+      "spans": {
+       "glass": [
+        138,
+        145
+       ],
+       "thickness_mm": [
+        134,
+        135
+       ],
+       "width_mm": [
+        146,
+        149
+       ],
+       "height_mm": [
+        152,
+        156
+       ],
+       "quantity": [
+        128,
+        129
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "extra clear",
+      "thickness_mm": 12,
+      "width_mm": null,
+      "height_mm": null,
+      "quantity": null,
+      "area_sqm": null,
+      "source": "The table top is 12mm extra clear, 5 feet by 3 feet I think",
+      "spans": {
+       "glass": [
+        201,
+        212
+       ],
+       "thickness_mm": [
+        196,
+        198
+       ]
+      },
+      "problems": [
+       {
+        "field": "width_mm",
+        "text": "The width could not be read."
+       },
+       {
+        "field": "height_mm",
+        "text": "The height could not be read."
+       },
+       {
+        "field": "quantity",
+        "text": "The quantity could not be read."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      283,
+      290
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   },
+   "guesses": {
+    "reference": "SKT/417",
+    "lines": [
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 10,
+      "width_mm": 900,
+      "height_mm": 2100,
+      "quantity": 4,
+      "area_sqm": null,
+      "source": "4 pcs of 10mm clear toughened, 900 x 2100 mm each",
+      "spans": {
+       "glass": [
+        55,
+        70
+       ],
+       "thickness_mm": [
+        50,
+        52
+       ],
+       "width_mm": [
+        72,
+        75
+       ],
+       "height_mm": [
+        78,
+        82
+       ],
+       "quantity": [
+        41,
+        42
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "frosted",
+      "thickness_mm": 8,
+      "width_mm": 600,
+      "height_mm": 1200,
+      "quantity": 2,
+      "area_sqm": null,
+      "source": "2 pcs 8mm frosted 600 x 1200 mm",
+      "spans": {
+       "glass": [
+        138,
+        145
+       ],
+       "thickness_mm": [
+        134,
+        135
+       ],
+       "width_mm": [
+        146,
+        149
+       ],
+       "height_mm": [
+        152,
+        156
+       ],
+       "quantity": [
+        128,
+        129
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "extra clear",
+      "thickness_mm": 12,
+      "width_mm": 1500,
+      "height_mm": 900,
+      "quantity": 1,
+      "area_sqm": null,
+      "source": "The table top is 12mm extra clear, 5 feet by 3 feet I think",
+      "spans": {
+       "glass": [
+        201,
+        212
+       ],
+       "thickness_mm": [
+        196,
+        198
+       ]
+      },
+      "problems": [
+       {
+        "field": "width_mm",
+        "text": "The width 1500 is not written here."
+       },
+       {
+        "field": "height_mm",
+        "text": "The height 900 is not written here."
+       },
+       {
+        "field": "quantity",
+        "text": "The quantity 1 is not written here."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      283,
+      290
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   }
+  }
+ },
+ {
+  "id": "scan",
+  "title": "Scanned work order",
+  "text": "NORTHGATE INTERIORS\nWork order NG-0086\n\n1)  6 mm clear        24 x 36 inch      12 pcs\n2)  6 mm clear        24 x 36 inch      12 pcs\n3)  12 mm bronze tinted  1100 x 2400 mm  5 pcs   13.20 sqm\n4)  10 mm clear toughened  85 x 2100 mm  3 pcs\n\nChecked by: R.\n",
+  "reader": "rules reader",
+  "cases": {
+   "honest": {
+    "reference": "NG-0086",
+    "lines": [
+     {
+      "glass": "clear",
+      "thickness_mm": 6.0,
+      "width_mm": 609.6,
+      "height_mm": 914.4,
+      "quantity": 12,
+      "area_sqm": null,
+      "source": "1)  6 mm clear        24 x 36 inch      12 pcs",
+      "spans": {
+       "glass": [
+        49,
+        54
+       ],
+       "thickness_mm": [
+        44,
+        45
+       ],
+       "width_mm": [
+        62,
+        64
+       ],
+       "height_mm": [
+        67,
+        69
+       ],
+       "quantity": [
+        80,
+        82
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear",
+      "thickness_mm": 6.0,
+      "width_mm": 609.6,
+      "height_mm": 914.4,
+      "quantity": 12,
+      "area_sqm": null,
+      "source": "2)  6 mm clear        24 x 36 inch      12 pcs",
+      "spans": {
+       "glass": [
+        96,
+        101
+       ],
+       "thickness_mm": [
+        91,
+        92
+       ],
+       "width_mm": [
+        109,
+        111
+       ],
+       "height_mm": [
+        114,
+        116
+       ],
+       "quantity": [
+        127,
+        129
+       ]
+      },
+      "problems": [
+       {
+        "field": "line",
+        "text": "Same glass and size as an earlier line. Check it is not listed twice."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "bronze tinted",
+      "thickness_mm": 12.0,
+      "width_mm": 1100.0,
+      "height_mm": 2400.0,
+      "quantity": 5,
+      "area_sqm": 13.2,
+      "source": "3)  12 mm bronze tinted  1100 x 2400 mm  5 pcs   13.20 sqm",
+      "spans": {
+       "glass": [
+        144,
+        157
+       ],
+       "thickness_mm": [
+        138,
+        140
+       ],
+       "width_mm": [
+        159,
+        163
+       ],
+       "height_mm": [
+        166,
+        170
+       ],
+       "quantity": [
+        175,
+        176
+       ],
+       "area_sqm": [
+        183,
+        188
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 10.0,
+      "width_mm": 85.0,
+      "height_mm": 2100.0,
+      "quantity": 3,
+      "area_sqm": null,
+      "source": "4)  10 mm clear toughened  85 x 2100 mm  3 pcs",
+      "spans": {
+       "glass": [
+        203,
+        218
+       ],
+       "thickness_mm": [
+        197,
+        199
+       ],
+       "width_mm": [
+        220,
+        222
+       ],
+       "height_mm": [
+        225,
+        229
+       ],
+       "quantity": [
+        234,
+        235
+       ]
+      },
+      "problems": [
+       {
+        "field": "width_mm",
+        "text": "85 mm is outside 100 to 6000 mm. Check the unit."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      31,
+      38
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   },
+   "invents": {
+    "reference": "NG-0086",
+    "lines": [
+     {
+      "glass": "clear",
+      "thickness_mm": 6.0,
+      "width_mm": 609.6,
+      "height_mm": 914.4,
+      "quantity": 12,
+      "area_sqm": null,
+      "source": "1)  6 mm clear        24 x 36 inch      12 pcs",
+      "spans": {
+       "glass": [
+        49,
+        54
+       ],
+       "thickness_mm": [
+        44,
+        45
+       ],
+       "width_mm": [
+        62,
+        64
+       ],
+       "height_mm": [
+        67,
+        69
+       ],
+       "quantity": [
+        80,
+        82
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 10,
+      "width_mm": 1000,
+      "height_mm": 2000,
+      "quantity": 5,
+      "area_sqm": null,
+      "source": "10 mm clear toughened 1000 x 2000 mm, qty 5",
+      "spans": {},
+      "problems": [
+       {
+        "field": "line",
+        "text": "These words are not in the document."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "clear",
+      "thickness_mm": 6.0,
+      "width_mm": 609.6,
+      "height_mm": 914.4,
+      "quantity": 12,
+      "area_sqm": null,
+      "source": "2)  6 mm clear        24 x 36 inch      12 pcs",
+      "spans": {
+       "glass": [
+        96,
+        101
+       ],
+       "thickness_mm": [
+        91,
+        92
+       ],
+       "width_mm": [
+        109,
+        111
+       ],
+       "height_mm": [
+        114,
+        116
+       ],
+       "quantity": [
+        127,
+        129
+       ]
+      },
+      "problems": [
+       {
+        "field": "line",
+        "text": "Same glass and size as an earlier line. Check it is not listed twice."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "bronze tinted",
+      "thickness_mm": 12.0,
+      "width_mm": 1100.0,
+      "height_mm": 2400.0,
+      "quantity": 5,
+      "area_sqm": 13.2,
+      "source": "3)  12 mm bronze tinted  1100 x 2400 mm  5 pcs   13.20 sqm",
+      "spans": {
+       "glass": [
+        144,
+        157
+       ],
+       "thickness_mm": [
+        138,
+        140
+       ],
+       "width_mm": [
+        159,
+        163
+       ],
+       "height_mm": [
+        166,
+        170
+       ],
+       "quantity": [
+        175,
+        176
+       ],
+       "area_sqm": [
+        183,
+        188
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 10.0,
+      "width_mm": 85.0,
+      "height_mm": 2100.0,
+      "quantity": 3,
+      "area_sqm": null,
+      "source": "4)  10 mm clear toughened  85 x 2100 mm  3 pcs",
+      "spans": {
+       "glass": [
+        203,
+        218
+       ],
+       "thickness_mm": [
+        197,
+        199
+       ],
+       "width_mm": [
+        220,
+        222
+       ],
+       "height_mm": [
+        225,
+        229
+       ],
+       "quantity": [
+        234,
+        235
+       ]
+      },
+      "problems": [
+       {
+        "field": "width_mm",
+        "text": "85 mm is outside 100 to 6000 mm. Check the unit."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      31,
+      38
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   },
+   "changes": {
+    "reference": "NG-0086",
+    "lines": [
+     {
+      "glass": "clear",
+      "thickness_mm": 6.0,
+      "width_mm": 609.6,
+      "height_mm": 914.4,
+      "quantity": 120,
+      "area_sqm": null,
+      "source": "1)  6 mm clear        24 x 36 inch      12 pcs",
+      "spans": {
+       "glass": [
+        49,
+        54
+       ],
+       "thickness_mm": [
+        44,
+        45
+       ],
+       "width_mm": [
+        62,
+        64
+       ],
+       "height_mm": [
+        67,
+        69
+       ]
+      },
+      "problems": [
+       {
+        "field": "quantity",
+        "text": "The quantity 120 is not written here."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "clear",
+      "thickness_mm": 6.0,
+      "width_mm": 609.6,
+      "height_mm": 914.4,
+      "quantity": 12,
+      "area_sqm": null,
+      "source": "2)  6 mm clear        24 x 36 inch      12 pcs",
+      "spans": {
+       "glass": [
+        96,
+        101
+       ],
+       "thickness_mm": [
+        91,
+        92
+       ],
+       "width_mm": [
+        109,
+        111
+       ],
+       "height_mm": [
+        114,
+        116
+       ],
+       "quantity": [
+        127,
+        129
+       ]
+      },
+      "problems": [
+       {
+        "field": "line",
+        "text": "Same glass and size as an earlier line. Check it is not listed twice."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "bronze tinted",
+      "thickness_mm": 12.0,
+      "width_mm": 1100.0,
+      "height_mm": 2400.0,
+      "quantity": 5,
+      "area_sqm": 13.2,
+      "source": "3)  12 mm bronze tinted  1100 x 2400 mm  5 pcs   13.20 sqm",
+      "spans": {
+       "glass": [
+        144,
+        157
+       ],
+       "thickness_mm": [
+        138,
+        140
+       ],
+       "width_mm": [
+        159,
+        163
+       ],
+       "height_mm": [
+        166,
+        170
+       ],
+       "quantity": [
+        175,
+        176
+       ],
+       "area_sqm": [
+        183,
+        188
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 10.0,
+      "width_mm": 85.0,
+      "height_mm": 2100.0,
+      "quantity": 3,
+      "area_sqm": null,
+      "source": "4)  10 mm clear toughened  85 x 2100 mm  3 pcs",
+      "spans": {
+       "glass": [
+        203,
+        218
+       ],
+       "thickness_mm": [
+        197,
+        199
+       ],
+       "width_mm": [
+        220,
+        222
+       ],
+       "height_mm": [
+        225,
+        229
+       ],
+       "quantity": [
+        234,
+        235
+       ]
+      },
+      "problems": [
+       {
+        "field": "width_mm",
+        "text": "85 mm is outside 100 to 6000 mm. Check the unit."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      31,
+      38
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   },
+   "guesses": {
+    "reference": "NG-0086",
+    "lines": [
+     {
+      "glass": "clear",
+      "thickness_mm": 6.0,
+      "width_mm": 609.6,
+      "height_mm": 914.4,
+      "quantity": 12,
+      "area_sqm": null,
+      "source": "1)  6 mm clear        24 x 36 inch      12 pcs",
+      "spans": {
+       "glass": [
+        49,
+        54
+       ],
+       "thickness_mm": [
+        44,
+        45
+       ],
+       "width_mm": [
+        62,
+        64
+       ],
+       "height_mm": [
+        67,
+        69
+       ],
+       "quantity": [
+        80,
+        82
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear",
+      "thickness_mm": 6.0,
+      "width_mm": 609.6,
+      "height_mm": 914.4,
+      "quantity": 12,
+      "area_sqm": null,
+      "source": "2)  6 mm clear        24 x 36 inch      12 pcs",
+      "spans": {
+       "glass": [
+        96,
+        101
+       ],
+       "thickness_mm": [
+        91,
+        92
+       ],
+       "width_mm": [
+        109,
+        111
+       ],
+       "height_mm": [
+        114,
+        116
+       ],
+       "quantity": [
+        127,
+        129
+       ]
+      },
+      "problems": [
+       {
+        "field": "line",
+        "text": "Same glass and size as an earlier line. Check it is not listed twice."
+       }
+      ],
+      "ready": false
+     },
+     {
+      "glass": "bronze tinted",
+      "thickness_mm": 12.0,
+      "width_mm": 1100.0,
+      "height_mm": 2400.0,
+      "quantity": 5,
+      "area_sqm": 13.2,
+      "source": "3)  12 mm bronze tinted  1100 x 2400 mm  5 pcs   13.20 sqm",
+      "spans": {
+       "glass": [
+        144,
+        157
+       ],
+       "thickness_mm": [
+        138,
+        140
+       ],
+       "width_mm": [
+        159,
+        163
+       ],
+       "height_mm": [
+        166,
+        170
+       ],
+       "quantity": [
+        175,
+        176
+       ],
+       "area_sqm": [
+        183,
+        188
+       ]
+      },
+      "problems": [],
+      "ready": true
+     },
+     {
+      "glass": "clear toughened",
+      "thickness_mm": 10.0,
+      "width_mm": 850,
+      "height_mm": 2100.0,
+      "quantity": 3,
+      "area_sqm": null,
+      "source": "4)  10 mm clear toughened  85 x 2100 mm  3 pcs",
+      "spans": {
+       "glass": [
+        203,
+        218
+       ],
+       "thickness_mm": [
+        197,
+        199
+       ],
+       "height_mm": [
+        225,
+        229
+       ],
+       "quantity": [
+        234,
+        235
+       ]
+      },
+      "problems": [
+       {
+        "field": "width_mm",
+        "text": "The width 850 is not written here."
+       }
+      ],
+      "ready": false
+     }
+    ],
+    "problems": [],
+    "spans": {
+     "reference": [
+      31,
+      38
+     ]
+    },
+    "ready": false,
+    "total_area_sqm": null
+   }
+  }
+ }
+]
