@@ -1,0 +1,12 @@
+[project]
+name = "order-intake-ai"
+version = "1.0.0"
+description = "Reads messy glass orders and checks every value against the words it came from"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[project.optional-dependencies]
+claude = ["anthropic"]
+
+[tool.setuptools]
+packages = ["order_intake"]
