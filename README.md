@@ -2,6 +2,8 @@
 
 A Python tool that extracts line items from glass orders and checks every value against the original document. Anything that cannot be confirmed is marked for a person to review, with the reason.
 
+It is related to Order Studio, a tool I built for Birkan Engineering. A [recording of Order Studio](https://mohammed-ghanim-siddiqui.github.io/#orders) is on my portfolio.
+
 **[Live demo](https://mohammed-ghanim-siddiqui.github.io/order-intake-ai/)** &nbsp; [![Tests](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai/actions/workflows/tests.yml)
 
 <a href="https://mohammed-ghanim-siddiqui.github.io/order-intake-ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/demo-dark.gif"><img src="images/demo.gif" width="100%" alt="A model extracts a line that is not in the order, changes a number and fills a missing value, and each one is flagged"></picture></a>
