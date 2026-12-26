@@ -3,11 +3,11 @@ const data = await (await fetch(new URL("data.json", import.meta.url))).json();
 
 const $ = (id) => document.getElementById(id);
 const still = matchMedia("(prefers-reduced-motion:reduce)").matches;
-const MODES = { honest: "AI reads honestly", invents: "AI invents a line", changes: "AI changes a number", guesses: "AI fills a gap" };
+const MODES = { honest: "Correct output", invents: "Adds a false line", changes: "Changes a number", guesses: "Fills a missing value" };
 const CAUGHT = {
-  invents: ["Caught: a line nobody wrote", "Its source words are not in the document."],
-  changes: ["Caught: a number that changed", "The new quantity is not written anywhere in that line."],
-  guesses: ["Caught: a helpful guess", "The AI filled an empty field. The document never said so."],
+  invents: ["Flagged: a line that is not in the order", "The quoted source text is not in the document."],
+  changes: ["Flagged: a changed number", "The quantity does not appear in the source line."],
+  guesses: ["Flagged: a guessed value", "The model filled in a field that the document leaves blank."],
 };
 const FIELDS = [["thickness_mm", (v) => `${v} mm`, "Thickness"], ["glass", (v) => v, "Glass type"], ["width_mm", (v) => `${Math.round(v)} wide`, "Width"], ["height_mm", (v) => `${Math.round(v)} high`, "Height"], ["quantity", (v) => `${v} pieces`, "Quantity"], ["area_sqm", (v) => `${v} m² stated`, "Area"]];
 let doc = data[0];
@@ -67,9 +67,9 @@ function show() {
   later(400 + result.lines.length * step, () => {
     const ready = result.lines.filter((l) => l.ready).length;
     const all = result.lines.length;
-    const [title, text] = CAUGHT[mode] ?? [`${ready} of ${all} lines are ready`, `${all - ready} ${all - ready === 1 ? "needs" : "need"} a person. Every reason is written down.`];
+    const [title, text] = CAUGHT[mode] ?? [`${ready} of ${all} lines are ready`, `${all - ready} ${all - ready === 1 ? "needs" : "need"} review. The reason is shown on each line.`];
     $("verdict").innerHTML = `<span class="big">${title}</span>${text}`;
-    $("total").innerHTML = result.total_area_sqm ? `Total: <strong>${result.total_area_sqm} m²</strong>` : `Order <strong>${esc(result.reference ?? "without a reference")}</strong>. The total stays hidden until every line is ready.`;
+    $("total").innerHTML = result.total_area_sqm ? `Total: <strong>${result.total_area_sqm} m²</strong>` : `Order <strong>${esc(result.reference ?? "without a reference")}</strong>. The total is shown once every line is ready.`;
     if (!still) tour(result);
   });
 }
@@ -95,7 +95,7 @@ function row(l, i) {
   }
   div.append(chips);
   if (l.problems.length) div.insertAdjacentHTML("beforeend", `<ul>${l.problems.map((p) => `<li>${esc(p.text)}</li>`).join("")}</ul>`);
-  div.insertAdjacentHTML("beforeend", `<small>${invented ? "AI says it read" : "Read from"}: "${esc(l.source.replace(/\s+/g, " "))}"</small>`);
+  div.insertAdjacentHTML("beforeend", `<small>${invented ? "Quoted source" : "Source"}: "${esc(l.source.replace(/\s+/g, " "))}"</small>`);
   return div;
 }
 

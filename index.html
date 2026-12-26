@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Order intake AI</title>
-<meta name="description" content="An AI reads a messy glass order. Every value has to point at the words it came from. Make the AI lie and watch it get caught.">
-<meta property="og:title" content="Order intake AI">
-<meta property="og:description" content="Make the AI lie about an order, and watch it get caught.">
+<title>Order Intake AI</title>
+<meta name="description" content="Extracts order lines from unstructured text and checks every value against the original document.">
+<meta property="og:title" content="Order Intake AI">
+<meta property="og:description" content="Checks every value an AI model extracts from an order against the original text.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mohammed-ghanim-siddiqui.github.io/order-intake-ai/">
 <meta property="og:image" content="https://mohammed-ghanim-siddiqui.github.io/order-intake-ai/images/share.png">
@@ -18,11 +18,11 @@
 </head>
 <body>
 <div class="wrap">
-<header class="top"><b>Order intake AI</b><a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai">Code on GitHub</a></header>
+<header class="top"><b>Order Intake AI</b><a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai">Code on GitHub</a></header>
 <main>
 <section class="intro">
-  <h1>Make the AI lie. Watch it get caught.</h1>
-  <p class="lead">An AI can turn a messy order into neat rows. It can also make a row up. Here every value has to point at the words it came from, or a person gets to see it.</p>
+  <h1>Order intake with source checking</h1>
+  <p class="lead">An AI model can turn an unstructured order into a table, but it can also add details that were never in the document. This tool checks each value against the original text and sends anything it cannot confirm to a person for review.</p>
 
   <div class="pickers">
     <div role="group" aria-label="Document" id="docs"></div>
@@ -34,23 +34,23 @@
     <div class="table"><div class="paper" id="paper"></div></div>
     <div class="out"><p class="verdict" id="verdict" aria-live="polite"></p><div id="lines" class="lines"></div><p class="total" id="total"></p></div>
   </div>
-  <p class="fine">The three documents are made up, and the email reading is a saved example. The checking is real: these results come from running the Python in this repository.</p>
+  <p class="fine">The three documents are samples, and the email uses a saved model response. The checks shown here are the output of the Python code in this repository.</p>
 </section>
 
 <section>
-  <h2>Four questions for every line</h2>
+  <h2>What is checked on each line</h2>
   <div class="how">
-    <div><h3>Are these words in the document?</h3><p>If the AI invented a row, its source text is not there. That alone stops the most dangerous mistake.</p></div>
-    <div><h3>Is each number in those words?</h3><p>80 does not pass because 8 is there. One number cannot vouch for two fields either.</p></div>
-    <div><h3>Can it be made?</h3><p>7 mm is not a standard thickness, and a door 60 mm wide is a unit mistake, not a door.</p></div>
-    <div><h3>Does it add up?</h3><p>If the customer wrote an area, it has to match the sizes and the quantity.</p></div>
+    <div><h3>Source text exists</h3><p>The quoted source text must appear in the document. If the model has added a row, this check fails.</p></div>
+    <div><h3>Numbers match the source</h3><p>Each number must appear in the quoted text as a whole value, so 80 is not accepted because the text contains 8. One number also cannot be used for two fields.</p></div>
+    <div><h3>Values are realistic</h3><p>Thickness and dimensions are compared with standard ranges. A 7 mm pane or a 60 mm wide door is flagged, usually because of a unit error.</p></div>
+    <div><h3>Totals agree</h3><p>If the customer has written a total area, it must match the sizes and quantities.</p></div>
   </div>
 </section>
 
 <section class="model">
   <div>
-    <h2>Swap the reader, keep the checks</h2>
-    <p class="lead">Rules read a tidy order offline and for free. Claude reads the messy ones. Both hand over the same plain dictionary, and neither one is trusted.</p>
+    <h2>Rule-based or Claude reader</h2>
+    <p class="lead">Structured orders can be read with rules, which work offline. Unstructured ones can be read with Claude. Both return the same format and go through the same checks.</p>
   </div>
   <pre class="pane deep"><code>from order_intake import read_order, claude_reader
 
